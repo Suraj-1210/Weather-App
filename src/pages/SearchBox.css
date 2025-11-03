@@ -1,0 +1,20 @@
+.searchBox {
+  text-align: center;
+}
+
+.InfoBox {
+  text-align: center;
+}
+
+h3 {
+  color: black;
+}
+
+h2 {
+  color: black;
+}
+
+.cardContainer {
+  display: flex;
+  justify-content: center;
+}
